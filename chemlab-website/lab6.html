@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lab 6 — Pharmaceutical Analysis</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lab lab-6">
+  <header class="site-header">
+    <div class="branding">
+      
+      <div>
+        <h1>Lab 6 — Pharmaceutical Analysis</h1>
+        <p class="tag">Quality control, method validation, chromatography</p>
+      </div>
+    </div>
+    <nav>
+      <button class="mobile-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="index.html">Home</a>
+      <a href="lab1.html">Pharmaceutics</a>
+      <a href="lab2.html">Pharmaceutical Organic Chemistry</a>
+      <a href="lab3.html">Pharmacognosy</a>
+      <a href="lab4.html">Microbiology</a>
+      <a href="lab5.html">Pharmacology</a>
+      <a href="store.html">Store</a>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#labs">Labs</a> › Pharmaceutical Analysis</nav>
+
+    <section class="lab-hero card lab-premium">
+      <div>
+        <h2>Pharmaceutical Analysis Lab</h2>
+        <div class="lead">Method development for assay, impurity profiling, stability testing and instrumental analysis.</div>
+        <div class="lab-meta" style="margin-top:12px">
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <div style="min-width:160px"><strong>Lab Lead</strong><div class="muted">XYZ</div></div>
+            <div style="margin-left:auto"><span class="promo-badge">QC Lab</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="tabs" role="tablist" aria-label="Lab sections">
+            <button class="tab active" id="tab-overview" role="tab" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Overview</button>
+            <button class="tab" id="tab-sops" role="tab" aria-controls="panel-sops" aria-selected="false" data-tab="sops">SOPs</button>
+            <button class="tab" id="tab-equipment" role="tab" aria-controls="panel-equipment" aria-selected="false" data-tab="equipment">Equipment</button>
+            <button class="tab" id="tab-research" role="tab" aria-controls="panel-research" aria-selected="false" data-tab="research">Projects</button>
+          </div>
+            <div class="tab-content" id="panel-chemicals" role="tabpanel" aria-labelledby="tab-chemicals" style="margin-top:18px">
+              <h4>Key Chemicals Used</h4>
+              <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                <thead>
+                  <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name">Potassium Dihydrogen Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Dihydrogen Phosphate">40 g</td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td>Acetonitrile</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Acetonitrile">250 mL</td></tr>
+                  <tr><td>Buffer Solutions</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Buffer Solutions">500 mL</td></tr>
+                  <tr><td>Standard Reference Compounds</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Standard Reference Compounds">5 g</td></tr>
+                  <tr><td>Methanol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Methanol">300 mL</td></tr>
+                  <tr><td>Phosphate Buffer</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Phosphate Buffer">400 mL</td></tr>
+                  <tr><td>Sodium Hydroxide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Hydroxide">20 g</td></tr>
+                  <tr><td>Hydrochloric Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Hydrochloric Acid">30 mL</td></tr>
+                  <tr><td>Potassium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Chloride">25 g</td></tr>
+                  <tr><td>Water (HPLC grade)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Water (HPLC grade)">1 L</td></tr>
+                    <tr><td>Trifluoroacetic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Trifluoroacetic Acid">5 mL</td></tr>
+                    <tr><td>Formic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Formic Acid">10 mL</td></tr>
+                    <tr><td>Ammonium Acetate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ammonium Acetate">8 g</td></tr>
+                    <tr><td>Ammonium Formate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ammonium Formate">7 g</td></tr>
+                    <tr><td>Potassium Dihydrogen Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Dihydrogen Phosphate">6 g</td></tr>
+                    <tr><td>Potassium Hydrogen Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Hydrogen Phosphate">5 g</td></tr>
+                    <tr><td>Sodium Dihydrogen Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Dihydrogen Phosphate">4 g</td></tr>
+                    <tr><td>Sodium Hydrogen Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Hydrogen Phosphate">3 g</td></tr>
+                    <tr><td>Acetic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Acetic Acid">2 mL</td></tr>
+                    <tr><td>Citric Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Citric Acid">2 g</td></tr>
+                    <tr><td>Phosphoric Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Phosphoric Acid">2 mL</td></tr>
+                    <tr><td>Chloroform</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Chloroform">1 mL</td></tr>
+                    <tr><td>Ethyl Acetate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ethyl Acetate">1 mL</td></tr>
+                    <tr><td>n-Hexane</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for n-Hexane">1 mL</td></tr>
+                    <tr><td>Toluene</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Toluene">1 mL</td></tr>
+                    <tr><td>Benzene</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Benzene">1 mL</td></tr>
+                    <tr><td>Isopropanol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Isopropanol">1 mL</td></tr>
+                    <tr><td>Butanol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Butanol">1 mL</td></tr>
+                    <tr><td>Dimethyl Sulfoxide (DMSO)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Dimethyl Sulfoxide (DMSO)">1 mL</td></tr>
+                    <tr><td>Dimethylformamide (DMF)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Dimethylformamide (DMF)">1 mL</td></tr>
+                    <tr><td>Acetone</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Acetone">1 mL</td></tr>
+                    <tr><td>Diethyl Ether</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Diethyl Ether">1 mL</td></tr>
+                    <tr><td>Petroleum Ether</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Petroleum Ether">1 mL</td></tr>
+                    <tr><td>Carbon Tetrachloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Carbon Tetrachloride">1 mL</td></tr>
+                    <tr><td>Hydrogen Peroxide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Hydrogen Peroxide">1 mL</td></tr>
+                    <tr><td>Sodium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Chloride">1 g</td></tr>
+                    <tr><td>Potassium Nitrate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Nitrate">1 g</td></tr>
+                    <tr><td>Calcium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Calcium Chloride">1 g</td></tr>
+                    <tr><td>Magnesium Sulfate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Magnesium Sulfate">1 g</td></tr>
+                    <tr><td>Ammonium Sulfate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ammonium Sulfate">1 g</td></tr>
+                </tbody>
+              </table>
+              <div class="muted" style="margin-top:6px">Click a value to edit. Changes are local only.</div>
+                        <h5 style="margin-top:24px">Add New Chemicals</h5>
+                        <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                          <thead>
+                            <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+                          </thead>
+                          <tbody>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          </tbody>
+                        </table>
+            </div>
+          <div class="tab-content" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+            <p>Analytical method development including HPLC, GC, UV, dissolution, and stability indicating assays. Industry-grade instrumentation and validated methods.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        
+        <div style="margin-top:12px" class="gallery">
+          
+        </div>
+
+        
+      </aside>
+    </section>
+
+    <div class="controls">
+      <button class="edit">Edit</button>
+      <button class="export">Export HTML</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

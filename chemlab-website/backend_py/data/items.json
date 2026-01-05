@@ -1,0 +1,6 @@
+[
+  {"id":"beakers","name":"Beakers","price":5.00,"image":"/assets/images/beakers.svg"},
+  {"id":"pipettes","name":"Pipettes","price":2.50,"image":"/assets/images/pipettes.svg"},
+  {"id":"gloves","name":"Gloves","price":1.00,"image":"/assets/images/gloves.svg"},
+  {"id":"goggles","name":"Safety Goggles","price":8.00,"image":"/assets/images/goggles.svg"}
+]

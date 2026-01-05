@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChemLab — View</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+/* Inlined styles from styles.css */
+:root{--bg: linear-gradient(180deg,#0f172a 0%, #071129 100%);--surface: rgba(255,255,255,0.04);--card: rgba(255,255,255,0.03);--accent1: #7c3aed;--accent2: #06b6d4;--muted:#9aa4b2;--glass: rgba(255,255,255,0.04);}*{box-sizing:border-box}body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:var(--bg);color: #e6eef8;margin:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}header.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 36px;background:transparent}.branding{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px}.site-header h1{font-family:'Space Grotesk', 'Inter', sans-serif;margin:0;font-weight:700;letter-spacing:0.4px}.site-header .tag{margin:0;color:var(--muted);font-size:0.9rem}nav a{margin-left:16px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;transition:all .18s}nav a:hover{color:var(--accent2);background:rgba(255,255,255,0.02);transform:translateY(-2px)}main{padding:36px;max-width:1100px;margin:36px auto}.hero{background:linear-gradient(135deg, rgba(124,58,237,0.14), rgba(6,182,212,0.06));border-radius:14px;padding:28px;box-shadow: 0 6px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}.hero-grid{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center}.hero-content h2{font-size:2.4rem;margin:0 0 8px 0}.hero-content p{color:var(--muted);max-width:52ch}.hero-visual{display:flex;align-items:center;justify-content:center}.labs{margin-top:22px;border-radius:12px;padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))}.labs ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;list-style:none;padding:0;margin:12px 0}.labs li{background:transparent;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}.labs a{color:#dbeafe;text-decoration:none;font-weight:600}.controls{margin-top:16px}button{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;border:none;padding:10px 14px;border-radius:9px;cursor:pointer;font-weight:600;box-shadow:0 6px 18px rgba(12,10,60,0.35);transition:transform .18s, box-shadow .18s}button:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,24,54,0.6)}button.export{background:linear-gradient(90deg,#475569,#1f2937)}article{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px}.edit-inline{border:1px dashed rgba(255,255,255,0.06);padding:6px}@media (max-width:720px){.hero-grid{grid-template-columns:1fr;}nav a{display:none}}
+  </style>
+</head>
+<body>
+  <!-- Inlined logo SVG and page body copied from index.html -->
+  <header class="site-header">
+    <div class="branding">
+      <!-- inline logo -->
+      <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ChemLab logo"><rect width="64" height="64" rx="12" fill="#111827"/><g transform="translate(12,12)"><circle cx="20" cy="8" r="6" fill="#7c3aed"/><rect x="0" y="22" width="40" height="6" rx="3" fill="#06b6d4"/></g></svg>
+      <div>
+        <h1>ChemLab</h1>
+        <p class="tag">Innovate. Analyze. Discover.</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lab1.html">Lab 1</a>
+      <a href="lab2.html">Lab 2</a>
+      <a href="lab3.html">Lab 3</a>
+      <a href="lab4.html">Lab 4</a>
+      <a href="lab5.html">Lab 5</a>
+      <a href="store.html">Store</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h2>Welcome to ChemLab</h2>
+          <p id="intro">Explore our five labs and the store. Click "Edit" to change page content and export it as a file.</p>
+          <div class="controls">
+            <button id="edit-page">Edit</button>
+            <button id="export-page">Export HTML</button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg width="300" height="220" viewBox="0 0 300 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#7dd3fc"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+            <rect x="10" y="10" rx="14" ry="14" width="140" height="140" fill="url(#g1)" opacity="0.12"/>
+            <circle cx="220" cy="60" r="50" fill="#06b6d4" opacity="0.12"/>
+            <path d="M40 180 L260 80" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="labs">
+      <h3>Labs overview</h3>
+      <ul>
+        <li><a href="lab1.html">Lab 1 — Organic Synthesis</a></li>
+        <li><a href="lab2.html">Lab 2 — Analytical Chemistry</a></li>
+        <li><a href="lab3.html">Lab 3 — Inorganic</a></li>
+        <li><a href="lab4.html">Lab 4 — Physical Chemistry</a></li>
+        <li><a href="lab5.html">Lab 5 — Biochemistry</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+// Inlined script.js
+function makeEditable(el){el.contentEditable = true;el.classList.add('edit-inline');el.focus();}
+function disableEditable(el){el.contentEditable = false;el.classList.remove('edit-inline');}
+function exportHTML(filename){const doc = document.documentElement.outerHTML;const blob = new Blob([doc], {type: 'text/html'});const url = URL.createObjectURL(blob);const a = document.createElement('a');a.href = url;a.download = filename || (document.title.replace(/\s+/g,'_') + '.html');document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);}
+function wirePage(){document.querySelectorAll('.edit').forEach(btn => {btn.addEventListener('click', ()=>{const art = document.getElementById('content') || document.querySelector('main');if(!art) return;if(art.isContentEditable){disableEditable(art);btn.textContent = 'Edit';} else {makeEditable(art);btn.textContent = 'Save';}});});document.querySelectorAll('.export').forEach(btn => {btn.addEventListener('click', ()=> exportHTML());});const editPage = document.getElementById('edit-page');const exportPage = document.getElementById('export-page');if(editPage){editPage.addEventListener('click', ()=>{const el = document.getElementById('intro');if(el.isContentEditable){ disableEditable(el); editPage.textContent='Edit'; }else { makeEditable(el); editPage.textContent='Save'; }});}if(exportPage){ exportPage.addEventListener('click', ()=> exportHTML()); }}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wirePage);else wirePage();
+  </script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lab 1 — Pharmaceutics (Room 205)</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lab lab-1">
+  <header class="site-header">
+    <div class="branding">
+      
+      <div>
+        <h1>Lab 1 — Pharmaceutics</h1>
+        <p class="tag">Room 205 · Pharmaceutics — formulations and dosage forms</p>
+      </div>
+    </div>
+    <nav>
+      <button class="mobile-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="index.html">Home</a>
+      <a href="lab2.html">Pharmaceutical Organic Chemistry</a>
+      <a href="lab3.html">Pharmacognosy</a>
+      <a href="lab4.html">Microbiology</a>
+      <a href="lab5.html">Pharmacology</a>
+      <a href="lab6.html">Pharmaceutical Analysis</a>
+      <a href="store.html">Store</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#labs">Labs</a> › Pharmaceutics</nav>
+
+    <section class="lab-hero card lab-premium">
+      <div>
+        <h2>Organic Synthesis Lab</h2>
+        <div class="lead">Reaction development, multi-step synthesis, purification and analytical method validation.</div>
+        <div class="lab-meta" style="margin-top:12px">
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <div style="min-width:160px"><strong>Lab Lead</strong><div class="muted">XYZ</div></div>
+            <div style="margin-left:auto"><span class="promo-badge">Safety First</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="tabs" role="tablist" aria-label="Lab sections">
+            <button class="tab active" id="tab-overview" role="tab" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Overview</button>
+            <button class="tab" id="tab-sops" role="tab" aria-controls="panel-sops" aria-selected="false" data-tab="sops">SOPs</button>
+            <button class="tab" id="tab-equipment" role="tab" aria-controls="panel-equipment" aria-selected="false" data-tab="equipment">Equipment</button>
+            <button class="tab" id="tab-research" role="tab" aria-controls="panel-research" aria-selected="false" data-tab="research">Research</button>
+          </div>
+          <div class="tab-content" id="panel-chemicals" role="tabpanel" aria-labelledby="tab-chemicals" style="margin-top:18px">
+            <h4>Key Chemicals Used</h4>
+            <table style="width:100%;border-collapse:collapse;margin-top:8px">
+              <thead>
+                <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+              </thead>
+              <tbody>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name">Paracetamol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Paracetamol">50 g</td></tr>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                <tr><td>Lactose Monohydrate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Lactose Monohydrate">200 g</td></tr>
+                <tr><td>Magnesium Stearate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Magnesium Stearate">10 g</td></tr>
+                <tr><td>Microcrystalline Cellulose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Microcrystalline Cellulose">100 g</td></tr>
+                <tr><td>Sodium Starch Glycolate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Starch Glycolate">15 g</td></tr>
+                <tr><td>Povidone (PVP)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Povidone (PVP)">8 g</td></tr>
+                <tr><td>Starch</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Starch">50 g</td></tr>
+                <tr><td>Talc</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Talc">20 g</td></tr>
+                <tr><td>Polyethylene Glycol (PEG 4000)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyethylene Glycol (PEG 4000)">12 g</td></tr>
+                <tr><td>Calcium Phosphate Dibasic</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Calcium Phosphate Dibasic">30 g</td></tr>
+                <tr><td>Citric Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Citric Acid">18 g</td></tr>
+                <tr><td>Sodium Bicarbonate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Bicarbonate">25 g</td></tr>
+                <tr><td>Gelatin</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Gelatin">10 g</td></tr>
+                <tr><td>Hydroxypropyl Methylcellulose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Hydroxypropyl Methylcellulose">15 g</td></tr>
+                <tr><td>Polyvinyl Alcohol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinyl Alcohol">8 g</td></tr>
+                <tr><td>Stearic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Stearic Acid">12 g</td></tr>
+                <tr><td>Calcium Carbonate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Calcium Carbonate">22 g</td></tr>
+                <tr><td>Glycerin</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Glycerin">30 mL</td></tr>
+                <tr><td>Sorbitol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sorbitol">40 g</td></tr>
+                <tr><td>Mannitol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Mannitol">35 g</td></tr>
+                <tr><td>Propylene Glycol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Propylene Glycol">20 mL</td></tr>
+                <tr><td>Ascorbic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ascorbic Acid">10 g</td></tr>
+                <tr><td>Sodium Benzoate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sodium Benzoate">5 g</td></tr>
+                <tr><td>Potassium Sorbate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Sorbate">6 g</td></tr>
+                <tr><td>Ethylcellulose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ethylcellulose">7 g</td></tr>
+                <tr><td>Carbomer</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Carbomer">4 g</td></tr>
+                <tr><td>Polysorbate 80</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polysorbate 80">3 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone">9 g</td></tr>
+                <tr><td>Silicon Dioxide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Silicon Dioxide">2 g</td></tr>
+                <tr><td>Calcium Lactate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Calcium Lactate">11 g</td></tr>
+                <tr><td>Aluminum Hydroxide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Aluminum Hydroxide">13 g</td></tr>
+                <tr><td>Magnesium Carbonate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Magnesium Carbonate">14 g</td></tr>
+                <tr><td>Polyacrylic Acid</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyacrylic Acid">5 g</td></tr>
+                <tr><td>Polyethylene Oxide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyethylene Oxide">6 g</td></tr>
+                <tr><td>Cellulose Acetate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Cellulose Acetate">7 g</td></tr>
+                <tr><td>Polyvinyl Acetate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinyl Acetate">8 g</td></tr>
+                <tr><td>Polyvinyl Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinyl Chloride">9 g</td></tr>
+                <tr><td>Polyvinyl Alcohol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinyl Alcohol">10 g</td></tr>
+                <tr><td>Polyethylene Glycol (PEG 6000)</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyethylene Glycol (PEG 6000)">11 g</td></tr>
+                <tr><td>Polypropylene Glycol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polypropylene Glycol">12 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone K30</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone K30">13 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone K90</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone K90">14 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone K120</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone K120">15 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone K17</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone K17">16 g</td></tr>
+                <tr><td>Polyvinylpyrrolidone K25</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyvinylpyrrolidone K25">17 g</td></tr>
+              </tbody>
+            </table>
+            <div class="muted" style="margin-top:6px">Click a value to edit. Changes are local only.</div>
+                      <h5 style="margin-top:24px">Add New Chemicals</h5>
+                      <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                        <thead>
+                          <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                        </tbody>
+                      </table>
+          </div>
+          <div class="tab-content" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+            <p>This lab focuses on designing and executing organic synthesis experiments, optimizing reaction conditions, purification and analytical verification. Students gain hands-on experience and safety discipline.</p>
+            
+          </div>
+          <div class="tab-content" id="panel-sops" role="tabpanel" aria-labelledby="tab-sops" aria-hidden="true" style="display:none">
+            <div class="accordion">
+              <div class="item"><div class="head"><div>SOP — Handling flammable solvents</div><div>+</div></div><div class="body">Procedure, PPE, ventilation, waste collection instructions.</div></div>
+              <div class="item"><div class="head"><div>SOP — Waste disposal & segregation</div><div>+</div></div><div class="body">Classify wastes, neutralization protocols and disposals.</div></div>
+            </div>
+          </div>
+          <div class="tab-content" id="equipment" style="display:none">
+            <div class="facility-grid">
+              <div class="facility"><strong>Rotary Evaporator</strong><div class="muted">50 L capacity</div></div>
+              <div class="facility"><strong>Analytical HPLC</strong><div class="muted">UHPLC module</div></div>
+              <div class="facility"><strong>Flash Chromatography</strong><div class="muted">Automated system</div></div>
+              <div class="facility"><strong>Glove Box</strong><div class="muted">Inert atmosphere</div></div>
+            </div>
+          </div>
+          <div class="tab-content" id="research" style="display:none">
+            <h4>Recent Publications</h4>
+            <ul>
+              <li><a href="#">Synthesis of X via Y — Journal A (2025)</a></li>
+              <li><a href="#">Novel purification strategies — Journal B (2024)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        
+        <div style="margin-top:12px" class="gallery">
+          
+        </div>
+
+        
+      </aside>
+    </section>
+
+    <div class="controls">
+      <button class="edit">Edit</button>
+      <button class="export">Export HTML</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

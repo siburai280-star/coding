@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lab 5 — Biochemistry</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="branding">
+      
+      <div>
+        <h1>Lab 5 — Biochemistry</h1>
+        <p class="tag">Enzymes & proteins</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lab1.html">Lab 1</a>
+      <a href="lab2.html">Lab 2</a>
+      <a href="lab3.html">Lab 3</a>
+      <a href="lab4.html">Lab 4</a>
+      <a href="store.html">Store</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#labs">Labs</a> › Pharmacology</nav>
+
+    <section class="lab-hero card lab-premium">
+      <div>
+        <h2>Biochemistry Lab</h2>
+        <div class="lead">Protein chemistry, enzymology, and molecular biology workflows for modern research.</div>
+        <div class="lab-meta" style="margin-top:12px">
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <div style="min-width:160px"><strong>Lab Lead</strong><div class="muted">XYZ</div></div>
+            <div style="margin-left:auto"><span class="promo-badge">Biosafety Level 2</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="overview">Overview</button>
+            <button class="tab" data-tab="sops">SOPs</button>
+            <button class="tab" data-tab="equipment">Equipment</button>
+            <button class="tab" data-tab="protocols">Protocols</button>
+          </div>
+            <div class="tab-content" id="panel-chemicals" role="tabpanel" aria-labelledby="tab-chemicals" style="margin-top:18px">
+              <h4>Key Chemicals Used</h4>
+              <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                <thead>
+                  <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name">Tris Buffer</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Tris Buffer">100 mL</td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                  <tr><td>SDS</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for SDS">5 g</td></tr>
+                  <tr><td>BSA</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for BSA">2 g</td></tr>
+                  <tr><td>Imidazole</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Imidazole">10 g</td></tr>
+                  <tr><td>Glycerol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Glycerol">20 mL</td></tr>
+                  <tr><td>NaCl</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for NaCl">30 g</td></tr>
+                  <tr><td>Urea</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Urea">15 g</td></tr>
+                  <tr><td>β-Mercaptoethanol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for β-Mercaptoethanol">5 mL</td></tr>
+                  <tr><td>EDTA</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for EDTA">3 g</td></tr>
+                  <tr><td>Protein Ladder</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Protein Ladder">1 mL</td></tr>
+                    <tr><td>HEPES Buffer</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for HEPES Buffer">10 mL</td></tr>
+                    <tr><td>Guanidine Hydrochloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Guanidine Hydrochloride">8 g</td></tr>
+                    <tr><td>Potassium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Chloride">12 g</td></tr>
+                    <tr><td>Calcium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Calcium Chloride">6 g</td></tr>
+                    <tr><td>Magnesium Chloride</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Magnesium Chloride">7 g</td></tr>
+                    <tr><td>Potassium Phosphate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Potassium Phosphate">5 g</td></tr>
+                    <tr><td>Phosphate Buffered Saline</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Phosphate Buffered Saline">20 mL</td></tr>
+                    <tr><td>Ammonium Sulfate</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ammonium Sulfate">9 g</td></tr>
+                    <tr><td>Polyethylene Glycol</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyethylene Glycol">11 g</td></tr>
+                    <tr><td>Polyacrylamide</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Polyacrylamide">13 g</td></tr>
+                    <tr><td>DNase I</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for DNase I">2 mg</td></tr>
+                    <tr><td>RNase A</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for RNase A">2 mg</td></tr>
+                    <tr><td>Lysozyme</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Lysozyme">1 g</td></tr>
+                    <tr><td>Trypsin</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Trypsin">1 g</td></tr>
+                    <tr><td>Chymotrypsin</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Chymotrypsin">1 g</td></tr>
+                    <tr><td>Pepsin</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Pepsin">1 g</td></tr>
+                    <tr><td>Proteinase K</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Proteinase K">1 g</td></tr>
+                    <tr><td>ATP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for ATP">1 g</td></tr>
+                    <tr><td>GTP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for GTP">1 g</td></tr>
+                    <tr><td>CTP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for CTP">1 g</td></tr>
+                    <tr><td>UTP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for UTP">1 g</td></tr>
+                    <tr><td>cAMP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for cAMP">1 g</td></tr>
+                    <tr><td>cGMP</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for cGMP">1 g</td></tr>
+                    <tr><td>FAD</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for FAD">1 g</td></tr>
+                    <tr><td>NADH</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for NADH">1 g</td></tr>
+                    <tr><td>NADPH</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for NADPH">1 g</td></tr>
+                    <tr><td>Coenzyme A</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Coenzyme A">1 g</td></tr>
+                    <tr><td>Glucose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Glucose">10 g</td></tr>
+                    <tr><td>Fructose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Fructose">10 g</td></tr>
+                    <tr><td>Sucrose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Sucrose">10 g</td></tr>
+                    <tr><td>Lactose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Lactose">10 g</td></tr>
+                    <tr><td>Maltose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Maltose">10 g</td></tr>
+                    <tr><td>Galactose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Galactose">10 g</td></tr>
+                    <tr><td>Ribose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Ribose">10 g</td></tr>
+                    <tr><td>Deoxyribose</td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage for Deoxyribose">10 g</td></tr>
+                </tbody>
+              </table>
+              <div class="muted" style="margin-top:6px">Click a value to edit. Changes are local only.</div>
+                        <h5 style="margin-top:24px">Add New Chemicals</h5>
+                        <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                          <thead>
+                            <tr style="background:rgba(255,255,255,0.03)"><th style="text-align:left;padding:6px">Chemical Name</th><th style="text-align:left;padding:6px">Avg. Daily Usage</th></tr>
+                          </thead>
+                          <tbody>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                            <tr><td contenteditable="true" class="edit-inline" aria-label="Edit chemical name"></td><td contenteditable="true" class="edit-inline" aria-label="Edit daily usage"></td></tr>
+                          </tbody>
+                        </table>
+            </div>
+          <div class="tab-content" id="overview">
+            <p>This lab covers enzymology, protein purification, and molecular biology basics, including expression systems and chromatography-based purification.</p>
+          </div>
+          <div class="tab-content" id="sops" style="display:none">
+            <div class="accordion">
+              <div class="item"><div class="head"><div>SOP — Biosafety & sterile techniques</div><div>+</div></div><div class="body">Sterile techniques, PPE and contamination controls.</div></div>
+              <div class="item"><div class="head"><div>SOP — Biological waste</div><div>+</div></div><div class="body">Handling, labeling and disposal procedures.</div></div>
+            </div>
+          </div>
+          <div class="tab-content" id="equipment" style="display:none">
+            <div class="facility-grid">
+              <div class="facility"><strong>FPLC</strong><div class="muted">Purification</div></div>
+              <div class="facility"><strong>Cold Room</strong><div class="muted">4°C storage</div></div>
+              <div class="facility"><strong>Gel Doc</strong><div class="muted">Imaging</div></div>
+              <div class="facility"><strong>Cell Hood</strong><div class="muted">Sterile work</div></div>
+            </div>
+          </div>
+          <div class="tab-content" id="protocols" style="display:none">
+            <h4>Sample Protocols</h4>
+            <ul>
+              <li>Expression & lysis</li>
+              <li>Chromatography workflows</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <div class="controls">
+      <button class="edit">Edit</button>
+      <button class="export">Export HTML</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

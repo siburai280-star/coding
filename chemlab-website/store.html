@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChemLab Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="branding">
+      <img src="logo.svg" alt="ChemLab logo" class="logo" width="48" height="48">
+      <div>
+        <h1>ChemLab Store</h1>
+        <p class="tag">Essential lab supplies</p>
+      </div>
+    </div>
+    <nav>
+      <button class="mobile-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="index.html">Home</a>
+      <a href="lab1.html">Lab 1</a>
+      <a href="lab2.html">Lab 2</a>
+      <a href="lab3.html">Lab 3</a>
+      <a href="lab4.html">Lab 4</a>
+      <a href="lab5.html">Lab 5</a>
+    </nav>
+  </header>
+  <main>
+    <section class="store-layout">
+      <aside class="sidebar card">
+        <div class="section">
+          <h4>Search & Sort</h4>
+          <label for="store-search" class="sr-only">Search the store</label>
+          <input id="store-search" aria-label="Search items" placeholder="Search items" style="width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04)">
+          <select id="store-sort" aria-label="Sort products" style="width:100%;margin-top:8px;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04)">
+            <option value="popular">Sort by: Popular</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div class="section" id="facet-categories" aria-label="Categories">
+          <h4>Categories</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label><input type="checkbox" class="facet-cat" data-cat="glassware"> Glassware <span class="muted facet-count" data-cat="glassware">0</span></label>
+            <label><input type="checkbox" class="facet-cat" data-cat="tools"> Tools <span class="muted facet-count" data-cat="tools">0</span></label>
+            <label><input type="checkbox" class="facet-cat" data-cat="safety"> Safety <span class="muted facet-count" data-cat="safety">0</span></label>
+            <label><input type="checkbox" class="facet-cat" data-cat="consumables"> Consumables <span class="muted facet-count" data-cat="consumables">0</span></label>
+          </div>
+        </div>
+        <div class="section">
+          <h4>Filters</h4>
+          <label><input type="checkbox" id="filter-stock"> In stock only</label>
+          <div style="margin-top:8px"><label>Max price: <input type="range" id="filter-price" min="0" max="200" value="200"></label>
+          <div class="muted">Up to $<span id="filter-price-val">200</span></div></div>
+        </div>
+      </aside>
+
+      <section style="min-height:400px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <h2>Store</h2>
+          <div class="muted">Showing <span id="store-count" aria-live="polite">0</span> items</div>
+        </div>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+        <div style="text-align:center;margin-top:12px"><button id="load-more" class="export" style="display:none">Load more</button></div>
+      </section>
+    </section>
+
+    <div class="controls">
+      <button class="edit">Edit</button>
+      <button class="export">Export HTML</button>
+    </div>
+
+    <!-- Floating cart button and panel -->
+    <button id="cart-fab" class="cart-fab" aria-label="Open cart">Cart (0)</button>
+    <div id="cart-panel" class="cart-panel" aria-hidden="true"></div>
+
+    <!-- quick product modal -->
+    <div class="modal product-modal" id="product-modal" role="dialog" aria-hidden="true" aria-label="Product details"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

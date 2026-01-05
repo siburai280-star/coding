@@ -1,0 +1,28 @@
+# Render manifest template (fill placeholders or use Render dashboard)
+# - Edit names and plans as desired in the Render UI after creating services.
+services:
+  - type: web_service
+    name: chemlab-backend
+    env: docker
+    plan: starter
+    dockerfilePath: backend_py/Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        from: SECRET_KEY
+      - key: DATABASE_URL
+        from: DATABASE_URL
+      - key: STRIPE_SECRET
+        from: STRIPE_SECRET
+
+  - type: web_service
+    name: chemlab-frontend
+    env: docker
+    plan: starter
+    dockerfilePath: Dockerfile.frontend
+    autoDeploy: true
+
+databases:
+  - name: chemlab-db
+    databaseName: chemlab
+    plan: starter

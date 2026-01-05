@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChemLab</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#7c3aed">
+  <meta name="description" content="ChemLab — premium laboratory facilities, courses, and a curated store for lab supplies">
+</head>
+<body>
+  <header class="site-header">
+    <div class="branding">
+      <img src="logo.svg" alt="ChemLab logo" class="logo" width="48" height="48">
+      <div>
+        <h1>ChemLab</h1>
+        <p class="tag">Innovate. Analyze. Discover.</p>
+      </div>
+    </div>
+    <nav>
+      <button class="mobile-toggle" id="nav-toggle">☰</button>
+      <button class="mobile-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="index.html">Home</a>
+      <a href="lab1.html">Pharmaceutics</a>
+      <a href="lab2.html">Pharmaceutical Organic Chemistry</a>
+      <a href="lab3.html">Pharmacognosy</a>
+      <a href="lab4.html">Microbiology</a>
+      <a href="lab5.html">Pharmacology</a>
+      <a href="lab6.html">Pharmaceutical Analysis</a>
+      <a href="store.html">Store</a>
+      <a href="pharmacy.html">Pharmacy</a>
+    </nav>
+  </header>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <main id="main-content">
+    <section class="hero hero-premium">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h2 class="hero-title">ChemLab — Where discovery meets precision</h2>
+          <p class="hero-sub">World-class lab facilities, curated courses, and a premium supply store — designed for research teams and advanced learners.</p>
+
+          <div class="hero-stats" aria-hidden="false">
+            <div class="stat"><div class="num" data-target="24">24</div><div class="muted">Specialized Resources</div></div>
+            <div class="stat"><div class="num" data-target="1200">1200</div><div class="muted">Successful Trainings</div></div>
+            <div class="stat"><div class="num" data-target="98">98%</div><div class="muted">Satisfaction</div></div>
+          </div>
+
+          <div class="controls hero-cta">
+            <button id="cta-book" class="">Book a Session</button>
+            <button id="cta-tour" class="export">Request Visit</button>
+          </div>
+
+          <form id="newsletter" class="newsletter" aria-label="Subscribe to updates">
+            <label for="nl-email" class="muted">Get updates & discounts</label>
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <input id="nl-email" name="email" type="email" placeholder="Your work email" required style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06)">
+              <button type="submit">Subscribe</button>
+            </div>
+            <div id="nl-msg" class="muted" aria-live="polite" style="margin-top:8px"></div>
+          </form>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <div class="animated-bg" aria-hidden="true"></div>
+          <div class="carousel" id="lab-carousel" aria-label="Labs preview">
+            <button class="carousel-nav prev" aria-label="Previous">‹</button>
+            <div class="carousel-track">
+              <div class="card"><h4>Pharmaceutics</h4><div class="muted">Room 205</div></div>
+              <div class="card"><h4>Pharmaceutical Organic Chemistry</h4><div class="muted">Synthesis & Analysis</div></div>
+              <div class="card"><h4>Pharmacognosy</h4><div class="muted">Natural Products</div></div>
+              <div class="card"><h4>Microbiology</h4><div class="muted">Microbial Studies</div></div>
+              <div class="card"><h4>Pharmacology</h4><div class="muted">Pharmacodynamics</div></div>
+              <div class="card"><h4>Pharmaceutical Analysis</h4><div class="muted">Quality Control</div></div>
+            </div>
+            <button class="carousel-nav next" aria-label="Next">›</button>
+          </div>
+
+          <div class="promo-band">Premium training & instrument time — <strong>Contact us</strong></div>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature"><h4>State-of-the-art Instruments</h4><p class="muted">Precision tools for research-grade data.</p></div>
+        <div class="feature"><h4>Curated Courses</h4><p class="muted">Hands-on modules by practicing scientists.</p></div>
+        <div class="feature"><h4>Trusted Supply Store</h4><p class="muted">Quality consumables and lab essentials.</p></div>
+      </div>
+    </section>
+
+    <section id="labs" class="labs">
+      <h3>Labs overview</h3>
+      <ul>
+        <li><a href="lab1.html">Lab 1 — Pharmaceutics (Room 205)</a></li>
+        <li><a href="lab2.html">Lab 2 — Pharmaceutical Organic Chemistry</a></li>
+        <li><a href="lab3.html">Lab 3 — Pharmacognosy</a></li>
+        <li><a href="lab4.html">Lab 4 — Microbiology</a></li>
+        <li><a href="lab5.html">Lab 5 — Pharmacology</a></li>
+        <li><a href="lab6.html">Lab 6 — Pharmaceutical Analysis</a></li>
+      </ul>
+    </section>
+
+    <section class="team card enhanced-team">
+      <h3>Meet the team — Pharmacy Department</h3>
+      <div class="team-grid">
+        <div class="card team-member" data-name="Dr. O. P. Tanwar" data-title="Faculty, Department of Pharmacy — SGSITS, Indore" data-bio="Profile coming soon.">
+          <img src="assets/images/team1.svg" alt="Dr. O. P. Tanwar" class="member-photo">
+          <h4>Dr. O. P. Tanwar</h4>
+          <p class="muted">Faculty, Department of Pharmacy — SGSITS, Indore</p>
+          <button class="view-profile">View profile</button>
+        </div>
+        <div class="card team-member" data-name="Dr. Vinit Singh" data-title="Faculty, Department of Pharmacy — SGSITS, Indore" data-bio="Profile coming soon.">
+          <img src="assets/images/team2.svg" alt="Dr. Vinit Singh" class="member-photo">
+          <h4>Dr. Vinit Singh</h4>
+          <p class="muted">Faculty, Department of Pharmacy — SGSITS, Indore</p>
+          <button class="view-profile">View profile</button>
+        </div>
+        <div class="card team-member" data-name="Dr. Sarad Pandey" data-title="Faculty, Department of Pharmacy — SGSITS, Indore" data-bio="Profile coming soon.">
+          <img src="assets/images/team3.svg" alt="Dr. Sarad Pandey" class="member-photo">
+          <h4>Dr. Sarad Pandey</h4>
+          <p class="muted">Faculty, Department of Pharmacy — SGSITS, Indore</p>
+          <button class="view-profile">View profile</button>
+        </div>
+        <div class="card team-member" data-name="Dr. Suresh Paswan" data-title="Faculty, Department of Pharmacy — SGSITS, Indore" data-bio="Profile coming soon.">
+          <img src="assets/images/team1.svg" alt="Dr. Suresh Paswan" class="member-photo">
+          <h4>Dr. Suresh Paswan</h4>
+          <p class="muted">Faculty, Department of Pharmacy — SGSITS, Indore</p>
+          <button class="view-profile">View profile</button>
+        </div>
+        <div class="card team-member" data-name="Dr. Punit Samiya" data-title="Faculty, Department of Pharmacy — SGSITS, Indore" data-bio="Profile coming soon.">
+          <img src="assets/images/team2.svg" alt="Dr. Punit Samiya" class="member-photo">
+          <h4>Dr. Punit Samiya</h4>
+          <p class="muted">Faculty, Department of Pharmacy — SGSITS, Indore</p>
+          <button class="view-profile">View profile</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h3>Trusted by labs worldwide</h3>
+      <div class="test-grid">
+        <blockquote class="card">"ChemLab's training and facilities accelerated our R&D timelines."<cite>— Pharma Co.</cite></blockquote>
+        <blockquote class="card">"The hands-on analytical lab made our team confident in method validation."<cite>— Food Lab</cite></blockquote>
+        <blockquote class="card">"Great instruments and an excellent instructional staff."<cite>— University Department</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

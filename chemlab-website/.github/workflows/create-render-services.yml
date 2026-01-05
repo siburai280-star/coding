@@ -1,0 +1,18 @@
+name: Create Render Services
+
+on:
+  workflow_dispatch:
+
+jobs:
+  create-services:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+      - name: Run create script
+        env:
+          RENDER_API_KEY: ${{ secrets.RENDER_API_KEY }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          chmod +x scripts/create_render_services.sh
+          ./scripts/create_render_services.sh
